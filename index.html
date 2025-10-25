@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">    
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz-Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <div class="screen active" id="Start-Screen">
+        <h1>Quiz Time</h1>
+        <p>Test That How Much Knowledge You Got!</p>
+        <button id="Start">Start Quiz</button>
+
+    </div>
+
+
+        <div class="screen " id="Quiz_screen">
+            <div class="header">
+                <h2 id="question-text">Question</h2>
+
+                <div class="quiz-info">
+                <p>
+                     Question <span id="current-question">1</span> of 
+                     <span id="total-questions">5</span>
+                </p>
+
+                <p>
+                     Score: <span id="score">0</span> 
+                </p>
+
+                </div>
+
+                   <div id="Answer" class="Answer">
+                            <!--
+                            Answer options will be dynamically added here
+                         -->
+
+                        </div>
+                               <div class="progress">
+                                    <div id="progress-bar"class="progress-bar">
+                                          
+                                    </div>
+                                </div>
+                    </div>
+
+       </div>
+       <div id="result-screen" class="screen">
+          <h1>Quiz result</h1>
+          <div class="result-info">
+            <!-- ...existing code... -->
+            <p>You scored 
+                <span id="final-score">0</span> out of 
+                <span id="max-score">5</span>
+            </p>
+<!-- ...existing code... -->
+            <div id="result-msg">Good job!</div>
+
+          </div>
+          <button id="restart-btn">Restart Quiz</button>
+
+       </div>
+
+</div>
+    
+    <script src="script.js" defer></script>
+</body>
+</html>
